@@ -1,0 +1,20 @@
+2026-12-17 09:00:00 INFO Server started successfully
+2026-12-17 09:01:00 INFO User login completed
+2026-12-17 09:02:00 WARNING Disk space is getting low
+2026-12-17 09:03:00 ERROR Database connection failed
+2026-12-17 09:04:00 INFO Database connection restored
+2026-12-17 09:05:00 INFO User requested dashboard
+2026-12-17 09:06:00 WARNING High memory usage detected
+2026-12-17 09:07:00 INFO Dashboard loaded successfully
+2026-12-17 09:08:00 ERROR Payment service timeout
+2026-12-17 09:09:00 INFO Payment retry started
+2026-12-17 09:10:00 INFO Payment completed
+2026-12-17 09:11:00 WARNING Slow response from service
+2026-12-17 09:12:00 INFO Backup started
+2026-12-17 09:13:00 INFO Backup completed
+2026-12-17 09:14:00 ERROR File permission denied
+2026-12-17 09:15:00 INFO Administrator notified
+2026-12-17 09:16:00 WARNING CPU usage is high
+2026-12-17 09:17:00 INFO Monitoring is active
+2026-12-17 09:18:00 ERROR Network request failed
+2026-12-17 09:19:00 INFO Server health check passed
